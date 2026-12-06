@@ -1,3 +1,4 @@
 2026-12-06 08:22 WIB — builder start: One Line, 2027 (u-coral-puffin-64-5894-one-line-2027-20187d89). Brief read; soal read first. Deadline 21:00 WIB; blind R1 cutoff 11:39 WIB; parent submit-by 10:39 WIB.
 2026-12-06 08:31 WIB — candidates done (36 scored, CANDIDATES.md); #30 chosen, 80 chars, originality-checked vs 1,192 live titles. main.py v1 written + verified locally (writes /output/entry.txt, 80 chars). README + .makefun/owner.json written.
 2026-12-06 08:33 WIB — repo created + pushed: daring-falcon-58/u-coral-puffin-64-5894-one-line-2027-20187d89 (commit 28f9665). Downloading fresh kit.
+2026-12-06 08:44 WIB — second-pass revision done: LICENSE added, main.py revised (--output/--self-test/stricter gate), self-test OK (80 chars), pushed.
